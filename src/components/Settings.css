@@ -1,0 +1,134 @@
+.settings-container {
+  padding: 3rem;
+  margin-left: 280px;
+  min-height: 100vh;
+  background: var(--background);
+}
+
+.settings-header {
+  margin-bottom: 3rem;
+}
+
+.settings-header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.settings-header .subtitle {
+  color: var(--text-muted);
+  font-size: 1.125rem;
+}
+
+.settings-content-wrapper {
+  max-width: 600px;
+}
+
+.config-card {
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.config-header {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--card-border);
+}
+
+.config-header h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.config-header p {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.config-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.config-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item-info span {
+  font-weight: 700;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.item-info p {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+
+/* Toggle Switch Styling */
+.toggle-switch {
+  width: 50px;
+  height: 26px;
+  background: rgba(100, 116, 139, 0.2);
+  border-radius: 20px;
+  position: relative;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.toggle-switch.on {
+  background: var(--primary);
+}
+
+.switch-handle {
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.toggle-switch.on .switch-handle {
+  left: calc(100% - 23px);
+}
+
+.role-badge {
+  padding: 0.5rem 1rem;
+  background: var(--primary);
+  color: white;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 1024px) {
+  .settings-container {
+    margin-left: 80px;
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .settings-container {
+    margin-left: 0;
+    padding: 1.5rem;
+    padding-top: 5rem;
+  }
+  
+  .settings-header h1 {
+    font-size: 2rem;
+  }
+  
+  .config-card {
+    padding: 1.5rem;
+  }
+}
